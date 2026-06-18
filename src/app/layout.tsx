@@ -19,7 +19,7 @@ const TITLE = SITE_NAME;
 const DESCRIPTION = "Minimal Next.js 16 starter template.";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://starter-next-js-16.vercel.app"),
+  metadataBase: new URL("https://fem-tech-book-club-landing-page.vercel.app"),
   icons: ["dark", "light"].map((theme) => ({
     media: `(prefers-color-scheme: ${theme})`,
     type: "image/svg+xml",
