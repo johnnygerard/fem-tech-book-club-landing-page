@@ -1,0 +1,16 @@
+# https://git-scm.com/docs/gitignore
+
+# Node.js dependencies
+/node_modules/
+
+# Next.js
+/.next/
+/out/
+
+# TypeScript
+/*.tsbuildinfo
+/next-env.d.ts
+
+# Vercel (auto-generated from Vercel CLI)
+.vercel
+.env*.local
