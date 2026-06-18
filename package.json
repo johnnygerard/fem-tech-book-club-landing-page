@@ -1,17 +1,4 @@
 {
-  "name": "fem-tech-book-club-landing-page",
-  "version": "0.0.0",
-  "private": true,
-  "type": "module",
-  "scripts": {
-    "build": "next build",
-    "check": "tsc --noEmit",
-    "deploy:preview": "vercel pull --environment=preview && vercel build && vercel deploy --prebuilt",
-    "deploy:production": "vercel pull --environment=production && vercel build --prod && vercel deploy --prebuilt --prod",
-    "dev": "next dev",
-    "lint": "eslint",
-    "start": "serve out -l 4000"
-  },
   "dependencies": {
     "clsx": "^2.1.1",
     "next": "16.2.6",
@@ -43,5 +30,18 @@
       "onFail": "warn",
       "version": "24"
     }
-  }
+  },
+  "name": "fem-tech-book-club-landing-page",
+  "private": true,
+  "scripts": {
+    "build": "next build",
+    "check": "tsc --noEmit",
+    "deploy:preview": "vercel pull --environment=preview && vercel build && vercel deploy --prebuilt",
+    "deploy:production": "vercel pull --environment=production && vercel build --prod && vercel deploy --prebuilt --prod",
+    "dev": "next dev",
+    "lint": "eslint",
+    "start": "serve out -l 4000"
+  },
+  "type": "module",
+  "version": "0.0.0"
 }
