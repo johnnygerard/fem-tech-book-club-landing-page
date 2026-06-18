@@ -1,16 +1,16 @@
 import "@/styles/global.css";
 import { clsx } from "clsx";
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { Inter, Martian_Mono } from "next/font/google";
 import type { FC, ReactNode } from "react";
 
-const sansFont = Geist({
-  variable: "--font-geist-sans",
+const sansFont = Inter({
+  variable: "--font-inter",
   subsets: ["latin"],
 });
 
-const monoFont = Geist_Mono({
-  variable: "--font-geist-mono",
+const monoFont = Martian_Mono({
+  variable: "--font-martian-mono",
   subsets: ["latin"],
 });
 
