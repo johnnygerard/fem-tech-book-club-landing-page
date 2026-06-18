@@ -10,4 +10,14 @@
 @theme inline {
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
+
+  --color-neutral-0: rgba(255, 255, 255, 1);
+  --color-neutral-100: rgba(250, 245, 243, 1);
+  --color-neutral-200: rgba(230, 225, 223, 1);
+  --color-neutral-700: rgba(56, 81, 89, 1);
+  --color-neutral-900: rgba(6, 38, 48, 1);
+
+  --color-light-salmon-50: rgba(255, 245, 239, 1);
+  --color-light-salmon-100: rgba(255, 226, 209, 1);
+  --color-light-salmon-500: rgba(254, 163, 111, 1);
 }
