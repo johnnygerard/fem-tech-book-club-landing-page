@@ -1,0 +1,11 @@
+{
+  "folders": [
+    { "path": "." },
+    { "path": "../rag-docs/content/docs-next-js" },
+    { "path": "../rag-docs/content/docs-react-19" },
+    { "path": "../rag-docs/content/docs-tailwind-css" },
+  ],
+  "settings": {
+    "js/ts.tsdk.path": "node_modules/typescript/lib",
+  },
+}
