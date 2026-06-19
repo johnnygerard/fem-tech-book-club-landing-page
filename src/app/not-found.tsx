@@ -6,10 +6,6 @@ export const metadata: Metadata = {
   description: "The page you are looking for does not exist.",
 };
 
-const NotFoundPage: FC = () => (
-  <main>
-    <h1 className="mt-20 text-center text-4xl font-bold">Not Found</h1>
-  </main>
-);
+const NotFoundPage: FC = () => null;
 
 export default NotFoundPage;
