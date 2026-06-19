@@ -14,9 +14,10 @@ const monoFont = Martian_Mono({
   subsets: ["latin"],
 });
 
-const SITE_NAME = "Next.js 16 Starter";
+const SITE_NAME = "Tech Book Club";
 const TITLE = SITE_NAME;
-const DESCRIPTION = "Minimal Next.js 16 starter template.";
+const DESCRIPTION =
+  "Join a developer-first book club for curated tech reads, thoughtful discussions, and in-person or virtual meetups.";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://fem-tech-book-club-landing-page.vercel.app"),
