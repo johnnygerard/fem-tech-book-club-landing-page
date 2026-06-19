@@ -16,6 +16,7 @@ export const Button: FC<Props> = ({
   icon,
   className,
   children,
+  type,
   ...props
 }) => {
   const Component = asChild ? Slot.Root : "button";
@@ -51,6 +52,7 @@ export const Button: FC<Props> = ({
         }[variant],
         className,
       )}
+      type={type ?? (asChild ? undefined : "button")}
       {...props}
     >
       <Slot.Slottable>{children}</Slot.Slottable>
