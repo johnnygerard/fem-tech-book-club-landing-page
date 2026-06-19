@@ -20,7 +20,9 @@ const DESCRIPTION =
   "Join a developer-first book club for curated tech reads, thoughtful discussions, and in-person or virtual meetups.";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://fem-tech-book-club-landing-page.vercel.app"),
+  metadataBase: new URL(
+    "https://fem-tech-book-club-landing-page-jgerard.vercel.app",
+  ),
   title: {
     template: `%s | ${SITE_NAME}`,
     default: TITLE,
