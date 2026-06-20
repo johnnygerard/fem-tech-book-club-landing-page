@@ -1,23 +1,17 @@
 import { Check } from "@/components/svg/icons/check";
+import { features as t } from "@/content/home.json";
 import Image from "next/image";
 import type { FC } from "react";
-
-const FEATURES = [
-  "Monthly curated tech reads selected by industry experts",
-  "Virtual and in-person meetups for deep-dive discussions",
-  "Early access to new tech book releases",
-  "Author Q&A sessions with tech thought leaders",
-];
 
 export const FeaturesSection: FC = () => (
   <section className="px-4 md:px-8" id="features-section">
     <div className="mx-auto flex max-w-296 flex-col gap-10 xl:flex-row xl:items-center xl:gap-20">
       <div className="flex flex-col gap-6 md:gap-8.5 xl:flex-1">
         <h2 className="text-preset-2-mobile text-neutral-900 md:text-preset-2">
-          Read together, grow together
+          {t.title}
         </h2>
         <ul className="flex flex-col gap-4 md:gap-6 xl:w-107.75">
-          {FEATURES.map((feature) => (
+          {t.items.map((feature) => (
             <li className="flex items-center gap-3.5" key={feature}>
               <span className="flex size-7 shrink-0 items-center justify-center rounded border-2 border-neutral-700 text-neutral-700">
                 <Check />

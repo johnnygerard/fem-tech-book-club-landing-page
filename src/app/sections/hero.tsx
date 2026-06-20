@@ -3,6 +3,7 @@ import { Button } from "@/components/button";
 import { Glow } from "@/components/glow";
 import { Grid } from "@/components/svg/grid";
 import { Star } from "@/components/svg/icons/star";
+import { hero as t } from "@/content/home.json";
 import Image from "next/image";
 import Link from "next/link";
 import type { FC } from "react";
@@ -28,17 +29,13 @@ export const HeroSection: FC = () => (
         <div className="flex flex-col gap-8 xl:w-142.5 xl:shrink-0">
           <div className="flex flex-col gap-6">
             <h1 className="bg-linear-107 from-light-salmon-500 from-[-11.37%] to-neutral-900 to-[61.84%] bg-clip-text text-preset-1-mobile text-transparent md:text-preset-1">
-              Join the ultimate tech book club
+              {t.title}
             </h1>
-            <p className="text-preset-5 text-neutral-700">
-              Turn your reading time into learning time with fellow tech
-              enthusiasts. Get curated recommendations, join vibrant
-              discussions, and level up your skills one chapter at a time.
-            </p>
+            <p className="text-preset-5 text-neutral-700">{t.description}</p>
           </div>
           <div className="flex flex-col gap-5 md:items-start">
             <Button className="w-full uppercase md:w-auto" icon="arrow-down">
-              Review membership options
+              {t.cta}
             </Button>
             <div className="flex items-center gap-3">
               <ul className="flex shrink-0 -space-x-1.25">
@@ -62,7 +59,7 @@ export const HeroSection: FC = () => (
                   ))}
                 </div>
                 <p className="text-preset-7 text-neutral-700">
-                  200+ developers joined already
+                  {t.socialProof}
                 </p>
               </div>
             </div>

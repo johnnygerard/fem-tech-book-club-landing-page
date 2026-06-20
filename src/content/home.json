@@ -1,0 +1,17 @@
+{
+  "hero": {
+    "title": "Join the ultimate tech book club",
+    "description": "Turn your reading time into learning time with fellow tech enthusiasts. Get curated recommendations, join vibrant discussions, and level up your skills one chapter at a time.",
+    "cta": "Review membership options",
+    "socialProof": "200+ developers joined already"
+  },
+  "features": {
+    "title": "Read together, grow together",
+    "items": [
+      "Monthly curated tech reads selected by industry experts",
+      "Virtual and in-person meetups for deep-dive discussions",
+      "Early access to new tech book releases",
+      "Author Q&A sessions with tech thought leaders"
+    ]
+  }
+}
