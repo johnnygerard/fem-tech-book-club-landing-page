@@ -15,7 +15,7 @@ const AVATARS = [
 
 export const HeroSection: FC = () => (
   <section
-    className="relative isolate flex min-h-dvh flex-col justify-center gap-12 overflow-hidden bg-neutral-100 px-4 pt-6 pb-20 md:gap-16 md:px-8 md:pt-8"
+    className="relative isolate flex flex-col justify-center gap-12 overflow-hidden bg-neutral-100 px-4 pt-6 pb-20 md:gap-16 md:px-8 md:pt-8"
     id="hero-section"
   >
     <Glow className="bottom-0 left-1/2 -z-20 translate-y-1/2" />
