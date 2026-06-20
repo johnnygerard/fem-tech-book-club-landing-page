@@ -50,7 +50,7 @@ const RootLayout: FC<Props> = ({ children }) => (
     )}
     lang="en-US"
   >
-    <body>{children}</body>
+    <body className="bg-neutral-0">{children}</body>
   </html>
 );
 
