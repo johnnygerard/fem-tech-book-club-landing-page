@@ -26,7 +26,7 @@ export const FeaturesSection: FC = () => (
         className="w-full rounded-md object-cover md:rounded-xl xl:order-first xl:w-140 xl:shrink-0"
         height={1560}
         sizes="(min-width: 80rem) 35rem, 100vw"
-        src="/fem-tech-book-club-landing-page/tech-book-club-reading-group.png"
+        src="/fem-tech-book-club-landing-page/side-view-people-holding-books.png"
         width={1680}
       />
     </div>

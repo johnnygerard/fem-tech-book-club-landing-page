@@ -72,7 +72,7 @@ export const HeroSection: FC = () => (
             height={1818}
             preload
             sizes="(min-width: 80rem) 34.375rem, 100vw"
-            src="/fem-tech-book-club-landing-page/tech-book-club-discussion.png"
+            src="/fem-tech-book-club-landing-page/people-library-reading-club-learning-from-books.png"
             width={1620}
           />
         </div>
