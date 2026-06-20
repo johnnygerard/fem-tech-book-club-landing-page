@@ -70,12 +70,12 @@ export const HeroSection: FC = () => (
         </div>
         <div className="xl:flex-1">
           <Image
-            alt="Members of the tech book club reading and discussing books together in a library"
+            alt="A group of diverse tech enthusiasts gathered around a table, smiling and discussing an open book together at a book club meeting."
             className="w-full rounded-md object-cover md:rounded-xl"
             height={1818}
             preload
             sizes="(min-width: 80rem) 34.375rem, 100vw"
-            src="/fem-tech-book-club-landing-page/hero.png"
+            src="/fem-tech-book-club-landing-page/tech-book-club-discussion.png"
             width={1620}
           />
         </div>
