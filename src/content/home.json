@@ -13,5 +13,14 @@
       "Early access to new tech book releases",
       "Author Q&A sessions with tech thought leaders"
     ]
+  },
+  "process": {
+    "title": "Your tech reading journey",
+    "steps": [
+      "Choose your membership tier",
+      "Get your monthly book selection",
+      "Join our discussion forums",
+      "Attend exclusive meetups"
+    ]
   }
 }
