@@ -17,7 +17,10 @@ export const HeroSection: FC = () => (
     <Glow className="bottom-0 left-1/2 -z-20 translate-y-1/2 xl:translate-x-72 xl:translate-y-1/3" />
     <Grid aria-hidden className="absolute inset-0 -z-10" />
     <div className="mx-auto flex max-w-296 flex-col justify-center gap-12 md:gap-16 xl:gap-20">
-      <Link className="inline-block" href="/">
+      <Link
+        className="w-fit rounded-sm outline-2 outline-offset-4 outline-transparent transition-colors focus-visible:outline-neutral-700"
+        href="/"
+      >
         <Image alt="Tech book club" src={logo} unoptimized />
       </Link>
       <div className="flex flex-col gap-16 xl:flex-row xl:items-center">
