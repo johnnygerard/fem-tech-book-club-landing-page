@@ -3,6 +3,7 @@ import { FeaturesSection } from "@/app/sections/features";
 import { HeroSection } from "@/app/sections/hero";
 import { PricingSection } from "@/app/sections/pricing";
 import { ProcessSection } from "@/app/sections/process";
+import { TestimonialSection } from "@/app/sections/testimonial";
 import type { FC } from "react";
 
 const HomePage: FC = () => (
@@ -12,6 +13,7 @@ const HomePage: FC = () => (
     <BenefitsSection />
     <ProcessSection />
     <PricingSection />
+    <TestimonialSection />
   </main>
 );
 

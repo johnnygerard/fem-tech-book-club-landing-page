@@ -48,5 +48,10 @@
         "cta": "Talk to us"
       }
     ]
+  },
+  "testimonial": {
+    "rating": 5,
+    "quote": "This book club transformed my technical reading from a solitary activity into an enriching community experience. The discussions are gold!",
+    "author": "Sarah Chen, Software Architect"
   }
 }
