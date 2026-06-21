@@ -22,5 +22,31 @@
       "Join our discussion forums",
       "Attend exclusive meetups"
     ]
+  },
+  "pricing": {
+    "title": "Membership options",
+    "plans": [
+      {
+        "name": "Starter",
+        "price": "$19",
+        "period": "/month",
+        "features": ["1 book/month", "Online forums"],
+        "cta": "Subscribe now"
+      },
+      {
+        "name": "Pro",
+        "price": "$29",
+        "period": "/month",
+        "features": ["2 books/month", "Virtual meetups"],
+        "cta": "Subscribe now",
+        "highlighted": true
+      },
+      {
+        "name": "Enterprise",
+        "price": "Custom",
+        "features": ["Team access", "Private sessions"],
+        "cta": "Talk to us"
+      }
+    ]
   }
 }
