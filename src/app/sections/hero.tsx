@@ -55,7 +55,7 @@ export const HeroSection: FC = () => (
               <div className="flex flex-col gap-1">
                 <div className="flex">
                   {Array.from({ length: 5 }, (_, index) => (
-                    <Star key={index} />
+                    <Star className="size-6" key={index} />
                   ))}
                 </div>
                 <p className="text-preset-7 text-neutral-700">
