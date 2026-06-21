@@ -33,7 +33,7 @@ export const HeroSection: FC = () => (
           </div>
           <div className="flex flex-col gap-5 md:items-start">
             <Button className="w-full uppercase md:w-auto" icon="arrow-down">
-              {t.cta}
+              <a href="#pricing-section">{t.cta}</a>
             </Button>
             <div className="flex items-center gap-3">
               <AvatarList />
