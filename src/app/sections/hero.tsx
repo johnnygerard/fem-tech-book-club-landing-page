@@ -1,4 +1,5 @@
 import logo from "@/assets/images/logo.svg";
+import { AvatarList } from "@/components/avatar-list";
 import { Button } from "@/components/button";
 import { Glow } from "@/components/glow";
 import { Grid } from "@/components/svg/grid";
@@ -7,12 +8,6 @@ import { hero as t } from "@/content/home.json";
 import Image from "next/image";
 import Link from "next/link";
 import type { FC } from "react";
-
-const AVATARS = [
-  "/fem-tech-book-club-landing-page/social-proof/smiling-asian-man-avatar.png",
-  "/fem-tech-book-club-landing-page/social-proof/smiling-man-glasses-orange-sweater.png",
-  "/fem-tech-book-club-landing-page/social-proof/smiling-black-man-glasses-avatar.png",
-];
 
 export const HeroSection: FC = () => (
   <section
@@ -38,20 +33,7 @@ export const HeroSection: FC = () => (
               {t.cta}
             </Button>
             <div className="flex items-center gap-3">
-              <ul className="flex shrink-0 -space-x-1.25">
-                {AVATARS.map((src) => (
-                  <li key={src}>
-                    <Image
-                      alt=""
-                      className="size-10 rounded-full ring-[1.5px] ring-neutral-0"
-                      height={120}
-                      loading="eager"
-                      src={src}
-                      width={120}
-                    />
-                  </li>
-                ))}
-              </ul>
+              <AvatarList />
               <div className="flex flex-col gap-1">
                 <span className="sr-only">Rated 5 out of 5 stars.</span>
                 <div aria-hidden className="flex">
