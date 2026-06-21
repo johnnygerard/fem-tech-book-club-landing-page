@@ -1,5 +1,6 @@
 import { BenefitsSection } from "@/app/sections/benefits";
 import { FeaturesSection } from "@/app/sections/features";
+import { FooterSection } from "@/app/sections/footer";
 import { HeroSection } from "@/app/sections/hero";
 import { PricingSection } from "@/app/sections/pricing";
 import { ProcessSection } from "@/app/sections/process";
@@ -14,6 +15,7 @@ const HomePage: FC = () => (
     <ProcessSection />
     <PricingSection />
     <TestimonialSection />
+    <FooterSection />
   </main>
 );
 

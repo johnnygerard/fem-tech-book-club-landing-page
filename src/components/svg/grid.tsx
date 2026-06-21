@@ -12,6 +12,7 @@ export const Grid: FC<Props> = ({ theme = "light", ...props }) => {
       xmlns="http://www.w3.org/2000/svg"
       width="100%"
       height="100%"
+      opacity={theme === "dark" ? 0.5 : 1}
       {...props}
     >
       <defs>

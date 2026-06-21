@@ -53,5 +53,9 @@
     "rating": 5,
     "quote": "This book club transformed my technical reading from a solitary activity into an enriching community experience. The discussions are gold!",
     "author": "Sarah Chen, Software Architect"
+  },
+  "footer": {
+    "title": "Ready to debug your reading list?",
+    "copyright": "© 2024 – Tech Book Club"
   }
 }
