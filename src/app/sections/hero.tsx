@@ -53,7 +53,8 @@ export const HeroSection: FC = () => (
                 ))}
               </ul>
               <div className="flex flex-col gap-1">
-                <div className="flex">
+                <span className="sr-only">Rated 5 out of 5 stars.</span>
+                <div aria-hidden className="flex">
                   {Array.from({ length: 5 }, (_, index) => (
                     <Star className="size-6" key={index} />
                   ))}

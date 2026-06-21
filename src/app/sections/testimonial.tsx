@@ -5,9 +5,10 @@ import type { FC } from "react";
 export const TestimonialSection: FC = () => (
   <section className="px-4 md:px-8 xl:px-0" id="testimonial-section">
     <div className="mx-auto flex max-w-242.5 flex-col gap-8 xl:items-center">
-      <div aria-label={`${t.rating} out of 5 stars`} className="flex gap-1.5">
+      <span className="sr-only">Rated {t.rating} out of 5 stars.</span>
+      <div aria-hidden className="flex gap-1.5">
         {Array.from({ length: t.rating }, (_, index) => (
-          <Star aria-hidden className="size-7" key={index} />
+          <Star className="size-7" key={index} />
         ))}
       </div>
       <figure className="flex flex-col gap-8 xl:items-center">
