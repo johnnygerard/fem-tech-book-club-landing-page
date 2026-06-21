@@ -6,7 +6,10 @@ import { clsx } from "clsx";
 import type { FC } from "react";
 
 export const PricingSection: FC = () => (
-  <section className="px-4 md:px-8 xl:px-0" id="pricing-section">
+  <section
+    className="scroll-mt-8 px-4 md:scroll-mt-10 md:px-8 xl:scroll-mt-16 xl:px-0"
+    id="pricing-section"
+  >
     <div className="mx-auto flex max-w-85 flex-col gap-6 md:max-w-176 md:gap-10 xl:max-w-242.5 xl:gap-16">
       <h2 className="text-preset-2-mobile text-neutral-900 md:text-preset-2 xl:text-center">
         {t.title}
