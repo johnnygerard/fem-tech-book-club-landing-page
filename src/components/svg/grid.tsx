@@ -1,6 +1,10 @@
 import type { FC, SVGProps } from "react";
 
-export const Grid: FC<SVGProps<SVGSVGElement>> = (props) => (
+type Props = SVGProps<SVGSVGElement> & {
+  theme?: "light" | "dark";
+};
+
+export const Grid: FC<Props> = ({ theme = "light", ...props }) => (
   <svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" {...props}>
     <defs>
       <pattern
@@ -13,7 +17,8 @@ export const Grid: FC<SVGProps<SVGSVGElement>> = (props) => (
         <path
           d="M 30 0 H 0 V 30"
           fill="none"
-          stroke="rgba(10,13,22,0.04)"
+          stroke={theme === "light" ? "rgba(10,13,22)" : "#fff"}
+          strokeOpacity={0.04}
           strokeWidth={2.4}
         />
       </pattern>
