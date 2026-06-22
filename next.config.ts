@@ -3,7 +3,7 @@ import type { NextConfig } from "next";
 const nextConfig: NextConfig = {
   images: {
     loader: "custom",
-    loaderFile: "src/image-loader.ts",
+    loaderFile: "src/image-kit/loader.ts",
   },
   output: "export",
   reactCompiler: true,
