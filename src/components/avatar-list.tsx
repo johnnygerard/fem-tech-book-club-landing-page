@@ -18,6 +18,7 @@ export const AvatarList: FC = () => (
           className="size-10 rounded-full ring-[1.5px] ring-neutral-0"
           height={120}
           loading="eager"
+          fetchPriority="low"
           src={`${IMAGE_BASE_PATH}/${fileName}`}
           width={120}
         />
