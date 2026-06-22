@@ -5,6 +5,7 @@ import { Glow } from "@/components/glow";
 import { Grid } from "@/components/svg/grid";
 import { Star } from "@/components/svg/icons/star";
 import { hero as t } from "@/content/home.json";
+import { hero as heroImage } from "@/image-kit/data.json";
 import Image from "next/image";
 import Link from "next/link";
 import type { FC } from "react";
@@ -57,13 +58,13 @@ export const HeroSection: FC = () => (
         </div>
         <div className="xl:flex-1">
           <Image
-            alt="A group of diverse tech enthusiasts gathered around a table, smiling and discussing an open book together at a book club meeting."
+            alt={heroImage.alt}
             className="w-full rounded-md object-cover md:rounded-xl"
-            height={1818}
+            height={heroImage.height}
             preload
             sizes="(min-width: 80rem) 34.375rem, 100vw"
-            src="/fem-tech-book-club-landing-page/people-library-reading-club-learning-from-books.png"
-            width={1620}
+            src={heroImage.src}
+            width={heroImage.width}
           />
         </div>
       </div>

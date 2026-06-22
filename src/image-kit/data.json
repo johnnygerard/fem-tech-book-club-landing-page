@@ -1,0 +1,37 @@
+{
+  "hero": {
+    "src": "/fem-tech-book-club-landing-page/people-library-reading-club-learning-from-books.png",
+    "alt": "A group of diverse tech enthusiasts gathered around a table, smiling and discussing an open book together at a book club meeting.",
+    "width": 1818,
+    "height": 1620
+  },
+  "benefits": {
+    "src": "/fem-tech-book-club-landing-page/medium-shot-people-book-club.png",
+    "alt": "A diverse group of people smiling and engaged in a discussion while holding open books in a comfortable lounge setting.",
+    "width": 1680,
+    "height": 1560
+  },
+  "features": {
+    "src": "/fem-tech-book-club-landing-page/side-view-people-holding-books.png",
+    "alt": "A diverse group of people sitting around a coffee table, smiling and reading books together during a community meetup.",
+    "width": 1680,
+    "height": 1560
+  },
+  "avatars": [
+    {
+      "src": "/fem-tech-book-club-landing-page/social-proof/smiling-asian-man-avatar.png",
+      "width": 120,
+      "height": 120
+    },
+    {
+      "src": "/fem-tech-book-club-landing-page/social-proof/smiling-man-glasses-orange-sweater.png",
+      "width": 120,
+      "height": 120
+    },
+    {
+      "src": "/fem-tech-book-club-landing-page/social-proof/smiling-black-man-glasses-avatar.png",
+      "width": 120,
+      "height": 120
+    }
+  ]
+}

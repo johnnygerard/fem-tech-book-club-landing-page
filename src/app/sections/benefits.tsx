@@ -1,5 +1,6 @@
 import sketchEllipse from "@/assets/images/sketch-ellipse.svg";
 import technologies from "@/assets/images/technologies.svg";
+import { benefits as benefitsImage } from "@/image-kit/data.json";
 import Image from "next/image";
 import type { FC } from "react";
 
@@ -29,12 +30,12 @@ export const BenefitsSection: FC = () => (
       </div>
       <div className="relative xl:flex-1">
         <Image
-          alt="A diverse group of people smiling and engaged in a discussion while holding open books in a comfortable lounge setting."
+          alt={benefitsImage.alt}
           className="w-full rounded-xl object-cover md:rounded-2xl"
-          height={1560}
+          height={benefitsImage.height}
           sizes="(min-width: 80rem) 35rem, 100vw"
-          src="/fem-tech-book-club-landing-page/medium-shot-people-book-club.png"
-          width={1680}
+          src={benefitsImage.src}
+          width={benefitsImage.width}
         />
         <Image
           alt=""

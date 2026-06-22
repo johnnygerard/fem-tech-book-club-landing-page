@@ -1,5 +1,6 @@
 import { Check } from "@/components/svg/icons/check";
 import { features as t } from "@/content/home.json";
+import { features as featuresImage } from "@/image-kit/data.json";
 import Image from "next/image";
 import type { FC } from "react";
 
@@ -22,12 +23,12 @@ export const FeaturesSection: FC = () => (
         </ul>
       </div>
       <Image
-        alt="A diverse group of people sitting around a coffee table, smiling and reading books together during a community meetup."
+        alt={featuresImage.alt}
         className="w-full rounded-md object-cover md:rounded-xl xl:order-first xl:w-140 xl:shrink-0"
-        height={1560}
+        height={featuresImage.height}
         sizes="(min-width: 80rem) 35rem, 100vw"
-        src="/fem-tech-book-club-landing-page/side-view-people-holding-books.png"
-        width={1680}
+        src={featuresImage.src}
+        width={featuresImage.width}
       />
     </div>
   </section>
