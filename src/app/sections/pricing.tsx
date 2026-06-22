@@ -53,7 +53,9 @@ export const PricingSection: FC = () => (
                 ))}
               </ul>
             </div>
-            <Button className="w-full uppercase">{plan.cta}</Button>
+            <Button asChild className="w-full uppercase">
+              <a href={plan.href}>{plan.cta}</a>
+            </Button>
           </article>
         ))}
       </div>
