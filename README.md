@@ -1,18 +1,12 @@
-# Next.js 16 Starter
+# Frontend Mentor | Tech Book Club Landing Page
 
-![project status](https://img.shields.io/badge/project_status-active-success?style=for-the-badge)
+This is my solution to
+the [Tech book club landing page challenge](https://www.frontendmentor.io/challenges/tech-book-club-landing-page-fZQidjHU73)
+from [Frontend Mentor](https://www.frontendmentor.io/).
+
+![project status](https://img.shields.io/badge/project_status-completed-success?style=for-the-badge)
 [![live site](https://img.shields.io/badge/live_site-blue?style=for-the-badge)](https://fem-tech-book-club-landing-page-jgerard.vercel.app/)
-
-## Overview
-
-This starter repository facilitates the creation of new Next.js projects using the configuration described below. Note that this Next.js starter is configured for use with a [static export](https://nextjs.org/docs/app/guides/static-exports). To restore the default Next.js server behavior, remove `output: "export"` from `next.config.ts` and run these commands:
-
-```sh
-npm uninstall serve
-npm pkg set scripts.start='next start'
-```
-
-To learn how to use a GitHub template repository, check out [Creating a repository from a template](https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-repository-from-a-template).
+[![Lighthouse report](https://img.shields.io/badge/lighthouse_report-F44B21?style=for-the-badge&logo=lighthouse&logoColor=fff)](https://googlechrome.github.io/lighthouse/viewer/?gist=4b55efd8b7c57fc56ac9cc0e87c2ff60)
 
 ## Tech Stack
 
@@ -25,6 +19,7 @@ To learn how to use a GitHub template repository, check out [Creating a reposito
 ### Backend
 
 - **CDN**: [Vercel](https://vercel.com/docs/cdn)
+- **Image CDN**: [ImageKit](https://imagekit.io/)
 
 ## Dev Environment & Tools
 
