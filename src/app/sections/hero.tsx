@@ -61,6 +61,7 @@ export const HeroSection: FC = () => (
             alt={heroImage.alt}
             className="w-full rounded-md object-cover md:rounded-xl"
             height={heroImage.height}
+            placeholder={heroImage.lqip as `data:image/${string}`}
             preload
             sizes="(min-width: 80rem) 34.375rem, 100vw"
             src={heroImage.src}

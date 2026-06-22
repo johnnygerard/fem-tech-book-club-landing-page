@@ -26,6 +26,7 @@ export const FeaturesSection: FC = () => (
         alt={featuresImage.alt}
         className="w-full rounded-md object-cover md:rounded-xl xl:order-first xl:w-140 xl:shrink-0"
         height={featuresImage.height}
+        placeholder={featuresImage.lqip as `data:image/${string}`}
         sizes="(min-width: 80rem) 35rem, 100vw"
         src={featuresImage.src}
         width={featuresImage.width}

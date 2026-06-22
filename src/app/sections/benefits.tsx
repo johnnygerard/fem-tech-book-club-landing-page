@@ -33,6 +33,7 @@ export const BenefitsSection: FC = () => (
           alt={benefitsImage.alt}
           className="w-full rounded-xl object-cover md:rounded-2xl"
           height={benefitsImage.height}
+          placeholder={benefitsImage.lqip as `data:image/${string}`}
           sizes="(min-width: 80rem) 35rem, 100vw"
           src={benefitsImage.src}
           width={benefitsImage.width}
